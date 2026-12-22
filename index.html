@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for the CricScore Android app. Learn how CricScore handles your data locally with no tracking, ads, or third-party data collection." />
+  <title>Privacy Policy — CricScore</title>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --surface-alt: #f0f5f2;
+      --text: #16201b;
+      --text-muted: #52615a;
+      --border: #dce5df;
+      --accent: #1b6b43;
+      --accent-soft: #e6f4ec;
+      --accent-text: #135232;
+      --shadow: 0 8px 28px rgba(16, 40, 28, 0.06);
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1512;
+        --surface: #161f1b;
+        --surface-alt: #1c2822;
+        --text: #ecf3ef;
+        --text-muted: #a1b3aa;
+        --border: #27372f;
+        --accent: #4cc38a;
+        --accent-soft: #1a3327;
+        --accent-text: #7ae0ad;
+        --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-wrapper {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px 32px 30px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      border-top: 4px solid var(--accent);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+
+    .brand svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 3.5vw, 2.4rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 18px;
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-row strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    .summary-card .label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .summary-card .value {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--accent-text);
+    }
+
+    nav.toc {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-bottom: 24px;
+    }
+
+    nav.toc h2 {
+      margin: 0 0 10px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      border: none;
+      padding: 0;
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 4px 20px;
+      font-size: 0.94rem;
+    }
+
+    nav.toc a {
+      color: var(--accent-text);
+      text-decoration: none;
+    }
+
+    nav.toc a:hover,
+    nav.toc a:focus-visible {
+      text-decoration: underline;
+    }
+
+    main.policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 32px 32px;
+      box-shadow: var(--shadow);
+    }
+
+    section {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      padding-bottom: 8px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.32rem;
+      line-height: 1.3;
+      color: var(--text);
+      scroll-margin-top: 20px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 18px;
+      margin: 14px 0 0;
+      font-size: 0.95rem;
+    }
+
+    .contact-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    .contact-box p {
+      margin-bottom: 6px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent-text);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 600px) {
+      .page-wrapper {
+        padding: 20px 14px 48px;
+      }
+
+      header.hero,
+      main.policy-card {
+        padding: 24px 20px;
+      }
+
+      main.policy-card {
+        padding-top: 8px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+
+      .page-wrapper {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      header.hero,
+      main.policy-card,
+      .summary-card,
+      nav.toc {
+        box-shadow: none;
+        border-color: #cccccc;
+      }
+
+      nav.toc {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="hero">
+      <div class="brand" aria-label="App name">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M5.6 5.6c3.8 2.8 3.8 10 0 12.8"></path>
+          <path d="M18.4 5.6c-3.8 2.8-3.8 10 0 12.8"></path>
+        </svg>
+        CricScore
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">
+        Your privacy matters. This policy explains how the <strong>CricScore</strong> Android app handles information on your device.
+      </p>
+      <div class="meta-row">
+        <span><strong>Effective Date:</strong> December 23, 2026</span>
+        <span><strong>Last Updated:</strong> December 23, 2026</span>
+        <span><strong>Platform:</strong> Android (Google Play Store)</span>
+      </div>
+    </header>
+
+    <div class="summary-grid" aria-label="Privacy highlights">
+      <div class="summary-card">
+        <div class="label">Data Collection</div>
+        <div class="value">None Collected</div>
+      </div>
+      <div class="summary-card">
+        <div class="label">Data Storage</div>
+        <div class="value">Local Device Only</div>
+      </div>
+      <div class="summary-card">
+        <div class="label">Ads &amp; Tracking</div>
+        <div class="value">No Ads or Analytics</div>
+      </div>
+      <div class="summary-card">
+        <div class="label">Accounts Required</div>
+        <div class="value">No Sign-In Needed</div>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#information-we-collect">Information We Collect</a></li>
+        <li><a href="#local-storage">Local Storage &amp; Match Data</a></li>
+        <li><a href="#permissions">Device Permissions</a></li>
+        <li><a href="#third-party-services">Third-Party Services &amp; Ads</a></li>
+        <li><a href="#data-security">Data Security &amp; Retention</a></li>
+        <li><a href="#childrens-privacy">Children’s Privacy</a></li>
+        <li><a href="#your-rights">Your Rights &amp; Data Deletion</a></li>
+        <li><a href="#changes">Changes to This Policy</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ol>
+    </nav>
+
+    <main class="policy-card">
+      <section id="overview">
+        <h2>1. Overview</h2>
+        <p>
+          <strong>CricScore</strong> (“we,” “our,” or “the App”) is developed and maintained by
+          <strong>Rohit Ganji</strong> for Android devices distributed via the Google Play Store.
+        </p>
+        <p>
+          CricScore is designed to work strictly offline on your device. We do not require you to create an account,
+          we do not collect personal information, and we do not transmit your match data to external servers.
+        </p>
+      </section>
+
+      <section id="information-we-collect">
+        <h2>2. Information We Collect</h2>
+        <p>
+          <strong>We do not collect, store on our servers, share, or sell any personal data.</strong>
+        </p>
+        <p>Specifically, CricScore does <strong>not</strong> collect:</p>
+        <ul>
+          <li>Personal identifiers such as your name, email address, phone number, or account credentials.</li>
+          <li>Device identifiers, advertising IDs, or IP addresses.</li>
+          <li>Usage analytics, crash telemetry, or behavioral tracking data.</li>
+          <li>Location data, contacts, photos, camera feeds, or microphone audio.</li>
+          <li>Financial or payment information.</li>
+        </ul>
+      </section>
+
+      <section id="local-storage">
+        <h2>3. Local Storage &amp; Match Data</h2>
+        <p>
+          Any information you enter into CricScore—such as match scores, team names, player names, fixtures,
+          and match statistics—is stored <strong>exclusively locally on your Android device</strong> within the app’s
+          private storage.
+        </p>
+        <ul>
+          <li>We do not have access to this data.</li>
+          <li>This data is never uploaded to cloud servers controlled by us.</li>
+          <li>Your device’s operating system settings (such as Android Auto Backup, if enabled by you) may back up local app data to your personal Google account under Google’s terms.</li>
+        </ul>
+      </section>
+
+      <section id="permissions">
+        <h2>4. Device Permissions</h2>
+        <p>
+          CricScore does <strong>not</strong> request any sensitive device permissions such as camera, photos/media,
+          contacts, location, microphone, or phone state. The app only uses basic internal app storage required to
+          save your matches, teams, and settings on your device.
+        </p>
+      </section>
+
+      <section id="third-party-services">
+        <h2>5. Third-Party Services &amp; Ads</h2>
+        <p>
+          CricScore does <strong>not</strong> integrate any third-party analytics SDKs, crash-reporting tools,
+          advertising networks, social sign-in providers, or in-app billing services.
+        </p>
+        <p>
+          Please note that downloading, installing, or updating the app through the Google Play Store is governed
+          separately by Google’s own
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section id="data-security">
+        <h2>6. Data Security &amp; Retention</h2>
+        <p>
+          Because CricScore stores all data solely on your device, the security of your match data relies on your
+          device’s built-in Android sandboxing and lock-screen security protections. We do not retain any copy of
+          your data on external servers.
+        </p>
+        <p>
+          Your local data remains on your device for as long as you keep the app installed and do not clear its
+          storage or delete items within the app.
+        </p>
+      </section>
+
+      <section id="childrens-privacy">
+        <h2>7. Children’s Privacy</h2>
+        <p>
+          CricScore does not knowingly collect personal information from anyone, including children under the age
+          of 13 (or the minimum age required by applicable law in your jurisdiction). Because the app collects no
+          personal data and has no online accounts, tracking, or ads, it does not profile or target children.
+        </p>
+      </section>
+
+      <section id="your-rights">
+        <h2>8. Your Rights &amp; Data Deletion</h2>
+        <p>
+          Because we do not collect or hold any personal information on external servers, you remain in full control
+          of all data stored by CricScore. You can permanently delete your data at any time directly on your device:
+        </p>
+        <ul>
+          <li><strong>Delete specific items:</strong> Remove matches, teams, or records inside the CricScore app (where available).</li>
+          <li><strong>Delete all app data:</strong> Go to Android <em>Settings &rarr; Apps &rarr; CricScore &rarr; Storage &amp; cache &rarr; Clear storage</em>.</li>
+          <li><strong>Remove completely:</strong> Uninstall CricScore from your device.</li>
+        </ul>
+        <div class="callout">
+          Under applicable privacy laws (including GDPR, CCPA/CPRA, and India’s DPDP Act), we do not sell, share,
+          or process your personal data on external servers. If you have any questions about your privacy rights,
+          please contact us using the details below.
+        </div>
+      </section>
+
+      <section id="changes">
+        <h2>9. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time—for example, if we add new features such as cloud
+          sync, accounts, or analytics in a future release. Any updates will be published on this page with an
+          updated <strong>Last Updated</strong> date. We encourage you to review this policy periodically.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>10. Contact Us</h2>
+        <p>
+          If you have any questions, concerns, or feedback regarding this Privacy Policy or the CricScore app,
+          please contact us:
+        </p>
+        <div class="contact-box">
+          <p><strong>App Name:</strong> CricScore</p>
+          <p><strong>Developer / Publisher:</strong> Rohit Ganji</p>
+          <p><strong>Email:</strong> <a href="mailto:beta.co1257@gmail.com">beta.co1257@gmail.com</a></p>
+          <p><strong>Country / Region:</strong> India</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Rohit Ganji. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
